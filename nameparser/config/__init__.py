@@ -30,11 +30,7 @@ unexpected results. See `Customizing the Parser <customize.html>`_.
 """
 from __future__ import unicode_literals
 import sys
-try:
-    # Python 3.3+
-    from collections.abc import Set
-except ImportError:
-    from collections import Set
+from collections.abc import Set
 
 from nameparser.util import binary_type
 from nameparser.util import lc
