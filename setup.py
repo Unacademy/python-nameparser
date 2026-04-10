@@ -1,8 +1,5 @@
 #!/usr/bin/env python
-try:
-  from setuptools import setup
-except ImportError:
-  from distutils.core import setup
+from setuptools import setup
 import nameparser
 import os
 
@@ -21,13 +18,20 @@ setup(name='nameparser',
       author_email  = nameparser.__author_email__,
       license       = nameparser.__license__,
       keywords      = ['names','parser'],
+      python_requires='>=3.6',
       classifiers = [
           'Intended Audience :: Developers',
           'Operating System :: OS Independent',
           "License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)",
           'Programming Language :: Python',
-          'Programming Language :: Python :: 2',
           'Programming Language :: Python :: 3',
+          'Programming Language :: Python :: 3.6',
+          'Programming Language :: Python :: 3.7',
+          'Programming Language :: Python :: 3.8',
+          'Programming Language :: Python :: 3.9',
+          'Programming Language :: Python :: 3.10',
+          'Programming Language :: Python :: 3.11',
+          'Programming Language :: Python :: 3.12',
           'Development Status :: 5 - Production/Stable',
           'Natural Language :: English',
           "Topic :: Software Development :: Libraries :: Python Modules",
